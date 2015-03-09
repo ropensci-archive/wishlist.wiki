@@ -4,7 +4,7 @@ Despite this being ROpenSci-hosted, these are not limited to scientific packages
 
 ##Ideas for new packages
 1. A [Google Drive API client](https://github.com/ropensci/wishlist/wiki/Google-Drive-API-client).
-2. A mocking package.
+2. A [mocking package](https://github.com/ropensci/wishlist/wiki/mocking-package).
 
 ##Ideas for rebuilt packages
 1. An RDF reading/writing package
