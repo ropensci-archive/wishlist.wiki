@@ -7,5 +7,5 @@ Despite this being ROpenSci-hosted, these are not limited to scientific packages
 2. A [mocking package](https://github.com/ropensci/wishlist/wiki/mocking-package).
 
 ##Ideas for rebuilt packages
-1. An RDF reading/writing package
+1. [An RDF reading/writing package](https://github.com/ropensci/wishlist/wiki/RDF-reading-writing)
 2. A single, unified mapping package
