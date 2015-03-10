@@ -39,7 +39,7 @@ If anything, doing 'open science' is currently counter to productivity:
 
   > `Carole showed a version of the `[`Gartner hype cycle`](https://en.wikipedia.org/wiki/Hype_cycle)` during her talk, comparing how software/tools development leads to improvements in researcher productivity only after the trough of its development`
 
-## Advantages and impracticality of Rmarkdown
+### Advantages and impracticality of Rmarkdown
 
 Rmarkdown will aid productivity since it:
 * supports templating (no reduplication of efforts, consistent formatting, TeX control)
