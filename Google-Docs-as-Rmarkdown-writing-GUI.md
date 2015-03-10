@@ -69,7 +69,7 @@ With an existing script [`gdocs2md`](https://github.com/mangini/gdocs2md)* it's 
 
 ## To do
 
-Some of the following are implemented and/or described in existing forks of `gdocs2md`: see [its network graph](https://github.com/mangini/gdocs2md/network)
+Some of the following are implemented and/or described in [existing forks](https://github.com/mangini/gdocs2md/network) of `gdocs2md`
 - [ ] Switch from script editor to UI menu
 - [ ] Remove hard-coded folder ID (look at what other forks did to use currently active doc within UI button)
 - [ ] \(Option to) view output markdown in browser rather than saving/emailing
