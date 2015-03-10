@@ -83,3 +83,5 @@ Some of the following are implemented and/or described in [existing forks](https
 - [ ] Extensible way to add in DOIs - ideally from `dx.doi.org` links
    - perhaps use in-text like `{{cite:#DOI#}}` as implemented in [this](http://hublog.hubmed.org/archives/001946.html) Google Apps script already (*or* brilliantly `{{cite:http://dx.doi.org/#DOI#}}`
        - check all links, any `dx.doi.org` link could be passed as that, either generate citations or pass on to `knitcitations`
+
+Please add more items to this list if you have ideas.
