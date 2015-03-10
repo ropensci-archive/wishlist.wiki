@@ -1,0 +1,1 @@
+STBase is a new repository of automatically inferred phylogenetic trees. It is at http://stbase.org; a paper describing it is [available](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0117987) in PLOS One. It doesn't appear to have a formal API.
