@@ -18,3 +18,5 @@ The downside of this is that it doesn't offer any protection against the API str
 1. [Oliver](https://github.com/Ironholds) wrote this and endorses all of it, but that includes the "the downside..."
 
 ##Volunteers and work
+
+- Scott Wilson (@scottcwilson) 
