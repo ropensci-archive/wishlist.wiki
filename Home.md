@@ -5,6 +5,7 @@ Despite this being ROpenSci-hosted, these are not limited to scientific packages
 ##Ideas for new packages
 1. A [Google Drive API client](https://github.com/ropensci/wishlist/wiki/Google-Drive-API-client).
 2. A [mocking package](https://github.com/ropensci/wishlist/wiki/mocking-package).
+3. A [STBase interface](https://github.com/ropensci/wishlist/wiki/STBase-(phylogenetic-tree-database)).
 
 ##Ideas for rebuilt packages
 1. [An RDF reading/writing package](https://github.com/ropensci/wishlist/wiki/RDF-reading-writing)
