@@ -3,7 +3,7 @@
 > * Use Google Docs for ease of drafting, aiming to output Rmarkdown to increase the use of reproducible documents
 >    * Add some special codes to be interpreted as code chunks, perhaps make YAML generation more intuitive *etc.*
 > * More an idea for Google App Script (Javascript derivative) than an R package
->    * Noam [suggested](http://discuss.ropensci.org/t/directions-for-rchie-package-google-docs/144) this links to RGoogleDrive package development ([wishlist item 1](https://github.com/ropensci/wishlist/wiki/Google-Drive-API-client))
+>    * Noam [suggested](http://discuss.ropensci.org/t/directions-for-rchie-package-google-docs/144) this links to RGoogleDrive package dev. ([wishlist item 1](https://github.com/ropensci/wishlist/wiki/Google-Drive-API-client))
 > * Fledgling to-do list is [at the end](#to-do)
 
 ## Why Google Docs?
