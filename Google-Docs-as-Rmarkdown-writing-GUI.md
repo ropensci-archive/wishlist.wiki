@@ -1,3 +1,5 @@
+##Description
+
 > #####Summary:
 >
 > * Use Google Docs for ease of drafting, aiming to output Rmarkdown to increase the use of reproducible documents
@@ -6,7 +8,7 @@
 >    * Noam [suggested](http://discuss.ropensci.org/t/directions-for-rchie-package-google-docs/144) this links to RGoogleDrive package dev. ([wishlist item 1](https://github.com/ropensci/wishlist/wiki/Google-Drive-API-client))
 > * Fledgling to-do list is [at the end](#to-do)
 
-## Why Google Docs?
+### Why Google Docs?
 
 * Free desktop publishing program
 * Multi-user collaboration features (even chat)
@@ -22,7 +24,7 @@ Google Docs is designed to be intuitive, so I find drafting a document with it i
 
 It'd also be nice to use a graphical editor just to see the document in preparation more clearly during its writing.
 
-## Motivation
+### Motivation
 
 At a recent Open Data Manchester talk, Carole Goble suggested boosting productivity is the best way to advocate for the open science/RR project (arguably more so than reproducibility *per se*).
 
@@ -67,7 +69,7 @@ With an existing script [`gdocs2md`](https://github.com/mangini/gdocs2md)* it's 
 * Clarification of aims and feedback on desired use cases would be good.
 * The core of the Apps Script code converting a Google doc to a markdown string is [here](https://github.com/lmmx/devnotes/wiki/gdocs2md-debugging:-ital.-and-bold-links-mangled,-*-off-by-1#script-workings)
 
-## To do
+### To do
 
 Some of the following are implemented and/or described in [existing forks](https://github.com/mangini/gdocs2md/network) of `gdocs2md`
 - [ ] Switch from script editor to UI menu
@@ -85,3 +87,17 @@ Some of the following are implemented and/or described in [existing forks](https
        - check all links, any `dx.doi.org` link could be passed as that, either generate citations or pass on to `knitcitations`
 
 Please add more items to this list if you have ideas.
+
+##Necessary features
+
+1. Save a file as .Rmd, respecting file content
+2. Create a syntax to incorporate code chunks from markdown (Google Docs lack code block elements
+3. Write appropriate YAML (switches?)
+
+##Endorsements and additional suggestions
+
+1. [Louis](https://github.com/lmmx) wrote this and endorses all of it.
+
+##Volunteers and work
+
+Louis is working on a prototype that integrates functions created across disparate forks in the [`gdocs2Rmd`](https://github.com/lmmx/gdocs2Rmd/) repository in line with the goals of the to-do list above, and would welcome collaboration.
