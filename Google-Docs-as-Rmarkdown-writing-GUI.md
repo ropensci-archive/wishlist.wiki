@@ -92,7 +92,7 @@ Please add more items to this list if you have ideas.
 
 1. Save a file as .Rmd, respecting file content
 2. Create a syntax to incorporate code chunks from markdown (Google Docs lack code block elements
-3. Write appropriate YAML (switches?)
+3. Write appropriate YAML (including a UI with switches?)
 
 ##Endorsements and additional suggestions
 
@@ -100,4 +100,4 @@ Please add more items to this list if you have ideas.
 
 ##Volunteers and work
 
-Louis is working on a prototype that integrates functions created across disparate forks in the [`gdocs2Rmd`](https://github.com/lmmx/gdocs2Rmd/) repository in line with the goals of the to-do list above, and would welcome collaboration.
+Louis is working on a prototype that integrates functions created across disparate forks in the [`gdocs2Rmd`](https://github.com/lmmx/gdocs2Rmd/) repository in line with the goals of the to-do list above, and would welcome collaboration. Ideas for YAML switches (UI menu options) may be helpful.
