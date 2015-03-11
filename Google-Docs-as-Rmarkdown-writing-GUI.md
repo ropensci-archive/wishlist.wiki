@@ -73,7 +73,8 @@ With an existing script [`gdocs2md`](https://github.com/mangini/gdocs2md)* it's 
 
 Some of the following are implemented and/or described in [existing forks](https://github.com/mangini/gdocs2md/network) of `gdocs2md`
 - [ ] Switch from script editor to UI menu
-- [ ] Remove hard-coded folder ID (look at what other forks did to use currently active doc within UI button)
+- [x] [Removed](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3) hard-coded folder ID and using active doc
+   -  [ ] Check handling of folder when in top-level root Drive directory ([outputting `null`](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3#diff-22699f26512f5a42cffea5f777e37110R29))
 - [ ] \(Option to) view output markdown in browser rather than saving/emailing
 - [ ] Publish to the Chrome web store. **NB** guidelines [state](https://developers.google.com/apps-script/add-ons/publish):
      <pre>The add-on must be fully functional—it can't be a “work in progress.”</pre>
@@ -104,5 +105,7 @@ Please add more items to this list if you have ideas.
 ##Volunteers and work
 
 Louis is working on a prototype that integrates functions created across disparate forks in the [`gdocs2Rmd`](https://github.com/lmmx/gdocs2Rmd/) repository in line with the goals of the to-do list above, and would welcome collaboration. Ideas for YAML switches (UI menu options) may be helpful.
+
+* 11/3/15: [
 
 * Discussion also ongoing at [discuss.ropensci.org](http://discuss.ropensci.org/t/google-drive-docs-rmarkdown/143)
