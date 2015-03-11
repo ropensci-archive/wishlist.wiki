@@ -85,7 +85,7 @@ Some of the following are implemented and/or described in [existing forks](https
    - To ensure no slip ups (deleting user comments rather than metadata comments), should prefix these special metadata URL comments with `{img-src}`. Unlikely anyone would be using resolved comments but just in case.
    - Not retrieving deleted comments in the API call here means in the event that images are deleted could just set comment status to deleted too, but the undo capability... just check if parent image element is present upon generating markdown. In other direction delete all `{img-src}` prefixed comments and upload images from URL
    - NB: for now would need to ask users to add these odd comments themselves when pasting an image. Could look for a on-pasting event to generate it, but all uncharted territory. A UI menu to add images might be an idea, but not so user-friendly :construction: 
-   - The developers of LucidChart and others [have already figured this out](http://stackoverflow.com/questions/26597379/update-replace-inline-image-on-google-document) :+1: 
+   - The developers of LucidChart and others [have already figured this out](http://stackoverflow.com/questions/26597379/update-replace-inline-image-on-google-document). I still think using LINK_URL like this is a bad idea - users might want to apply links to images and should be able to..?
 - [ ] ...implement the above way to link images
 - [ ] Extensible way to add classes to objects, e.g. on `<pre>` elements
 - [ ] Some way to convert `<pre>` tag interior to HTML... `[This style]()` link formatting won't work within `<pre>` - Javascript post-processing?
