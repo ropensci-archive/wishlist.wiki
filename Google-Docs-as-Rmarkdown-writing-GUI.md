@@ -101,3 +101,5 @@ Please add more items to this list if you have ideas.
 ##Volunteers and work
 
 Louis is working on a prototype that integrates functions created across disparate forks in the [`gdocs2Rmd`](https://github.com/lmmx/gdocs2Rmd/) repository in line with the goals of the to-do list above, and would welcome collaboration. Ideas for YAML switches (UI menu options) may be helpful.
+
+* Discussion also ongoing at [discuss.ropensci.org](discuss.ropensci.org/t/google-drive-docs-rmarkdown/143)
