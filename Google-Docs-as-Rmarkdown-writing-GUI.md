@@ -81,7 +81,8 @@ Some of the following are implemented and/or described in [existing forks](https
    - see also [the guide to developing a plugin on supreetpal's fork](https://github.com/supreetpal/gdoc-markdown-converter/blob/develop/how-to-publish-google-doc-plugin.md)
 - [x] Way to add linked images (Google Docs by default converts to base64 for `![]({URL})`/`<img src="{URL}">` style images pasted in, and storing image files locally isn't er, 'scalable'. Hosting will be online anyway
    - add links to image src URL in comments (there are no other [attributes in which to store a URL](https://developers.google.com/apps-script/reference/document/attribute)) and mark comments as resolved to hide. Alternatively could delete comment, but the difference seems trivial / misleading.
-   - problem arises when an image is deleted during editing: comment remains (comments class [accessed through a whole other API](https://developers.google.com/drive/v2/reference/comments/list)). 
+   - problem arises when an image is deleted during editing: comment remains (comments class [accessed through a whole other API](https://developers.google.com/drive/v2/reference/comments/list)).
+   - is there really no way to get the parent element a comment is added to? It's clearly attached in the GUI so must be internally too... 
 - [ ] ...implement the above way to link images
 - [ ] Extensible way to add classes to objects, e.g. on `<pre>` elements
 - [ ] Some way to convert `<pre>` tag interior to HTML... `[This style]()` link formatting won't work within `<pre>` - Javascript post-processing?
