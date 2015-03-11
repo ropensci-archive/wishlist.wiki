@@ -78,7 +78,10 @@ Some of the following are implemented and/or described in [existing forks](https
 - [ ] Publish to the Chrome web store. **NB** guidelines [state](https://developers.google.com/apps-script/add-ons/publish):
      <pre>The add-on must be fully functional—it can't be a “work in progress.”</pre>
    - see also [the guide to developing a plugin on supreetpal's fork](https://github.com/supreetpal/gdoc-markdown-converter/blob/develop/how-to-publish-google-doc-plugin.md)
-- [ ] Way to add linked images (Google Docs by default converts to base64 for `![]({URL})`/`<img src="{URL}">` style images pasted in, and storing image files locally isn't er, 'scalable'. Hosting will be online anyway
+- [x] Way to add linked images (Google Docs by default converts to base64 for `![]({URL})`/`<img src="{URL}">` style images pasted in, and storing image files locally isn't er, 'scalable'. Hosting will be online anyway
+   - add links to image src URL in comments (there are no other [attributes in which to store a URL](https://developers.google.com/apps-script/reference/document/attribute)) and mark comments as resolved to hide. Alternatively could delete comment, but the difference seems trivial / misleading.
+   - problem arises when an image is deleted during editing: comment remains (comments class [accessed through a whole other API](https://developers.google.com/drive/v2/reference/comments/list)). 
+- [ ] ...implement the above way to link images
 - [ ] Extensible way to add classes to objects, e.g. on `<pre>` elements
 - [ ] Some way to convert `<pre>` tag interior to HTML... `[This style]()` link formatting won't work within `<pre>` - Javascript post-processing?
 - [ ] Extensible way to pass HTML on (markdown can mix the 2)
