@@ -87,7 +87,7 @@ Some of the following are implemented and/or described in [existing forks](https
    - NB: for now would need to ask users to add these odd comments themselves when pasting an image. Could look for a on-pasting event to generate it, but all uncharted territory. A UI menu to add images might be an idea, but not so user-friendly :construction: 
    - The developers of LucidChart and others [have already figured this out](http://stackoverflow.com/questions/26597379/update-replace-inline-image-on-google-document). I still think using LINK_URL like this is a bad idea - users might want to apply links to images and should be able to..?
 - [ ] ...implement the above way to link images
-- [ ] Extensible way to add classes to objects, e.g. on `<pre>` elements
+- [x] Extensible way to add classes to objects, e.g. on `<pre>` elements
 - [ ] Some way to convert `<pre>` tag interior to HTML... `[This style]()` link formatting won't work within `<pre>` - Javascript post-processing?
 - [ ] Extensible way to pass HTML on (markdown can mix the 2)
 - [ ] Extensible way to add in DOIs - ideally from `dx.doi.org` links
