@@ -73,6 +73,10 @@ With an existing script [`gdocs2md`](https://github.com/mangini/gdocs2md)* it's 
 
 Some of the following are implemented and/or described in [existing forks](https://github.com/mangini/gdocs2md/network) of `gdocs2md`
 - [ ] Switch from script editor to UI menu
+- [x] Add chunk syntax
+  `--- chunk param1="x", param2="y"` ... `---`
+   
+    ==> <code>\`\`\`{r param1="x", param2="y"</code> ... <code>\`\`\`</code>
 - [x] [Removed](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3) hard-coded folder ID and using active doc
    -  [ ] Check handling of folder when in top-level root Drive directory ([outputting `null`](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3#diff-22699f26512f5a42cffea5f777e37110R29))
 - [ ] \(Option to) view output markdown in browser rather than saving/emailing
@@ -87,8 +91,7 @@ Some of the following are implemented and/or described in [existing forks](https
    - NB: for now would need to ask users to add these odd comments themselves when pasting an image. Could look for a on-pasting event to generate it, but all uncharted territory. A UI menu to add images might be an idea, but not so user-friendly :construction: 
    - The developers of LucidChart and others [have already figured this out](http://stackoverflow.com/questions/26597379/update-replace-inline-image-on-google-document). I still think using LINK_URL like this is a bad idea - users might want to apply links to images and should be able to..?
 - [ ] ...implement the above way to link images
-- [x] Extensible way to add classes to objects, e.g. on `<pre>` elements
-- [ ] Some way to convert `<pre>` tag interior to HTML... `[This style]()` link formatting won't work within `<pre>` - Javascript post-processing?
+- [x] Extensible way to add languages to objects, e.g. python blocks (different from chunks)
 - [ ] Extensible way to pass HTML on (markdown can mix the 2)
 - [ ] Extensible way to add in DOIs - ideally from `dx.doi.org` links
    - perhaps use in-text like `{{cite:#DOI#}}` as implemented in [this](http://hublog.hubmed.org/archives/001946.html) Google Apps script already (*or* brilliantly `{{cite:http://dx.doi.org/#DOI#}}`
