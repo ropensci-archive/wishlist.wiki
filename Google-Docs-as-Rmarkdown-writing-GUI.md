@@ -76,7 +76,7 @@ Some of the following are implemented and/or described in [existing forks](https
 - [x] Add chunk syntax
   `--- chunk param1="x", param2="y"` ... `---`
    
-    ==> <code>\`\`\`{r param1="x", param2="y"</code> ... <code>\`\`\`</code>
+    ==> <code>\`\`\`{r param1="x", param2="y"}</code> ... <code>\`\`\`</code>
 - [x] [Removed](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3) hard-coded folder ID and using active doc
    -  [ ] Check handling of folder when in top-level root Drive directory ([outputting `null`](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3#diff-22699f26512f5a42cffea5f777e37110R29))
 - [ ] \(Option to) view output markdown in browser rather than saving/emailing
