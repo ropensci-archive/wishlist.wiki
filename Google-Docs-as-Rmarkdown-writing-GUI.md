@@ -72,7 +72,7 @@ With an existing script [`gdocs2md`](https://github.com/mangini/gdocs2md)* it's 
 ### To do
 
 Some of the following are implemented and/or described in [existing forks](https://github.com/mangini/gdocs2md/network) of `gdocs2md`
-- [x] Switch from script editor to UI menu
+- [x] [Switched](https://github.com/lmmx/gdocs2Rmd/commit/221953ccf43ebc0315b2f4090ec5b13911aed553#diff-b9bb3d8acee8ece8666b9f12b41b640cR31) from script editor to UI menu
 - [x] Add chunk syntax
   `--- chunk param1="x", param2="y"` ... `---`
    
