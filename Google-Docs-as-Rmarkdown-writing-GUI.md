@@ -78,6 +78,7 @@ Some of the following are implemented and/or described in [existing forks](https
    
     ==> <code>\`\`\`{r chunkname, param1="x", param2="y"}</code> ... <code>\`\`\`</code>
 - [x] [Removed](https://github.com/lmmx/gdocs2Rmd/commit/74de73064903e77bbb1e36024d5a1e9d280083c3) hard-coded folder ID and using active doc
+- [ ] 2 way editing - edits to Rmarkdown should be reflected in Google Docs by some reverse conversion.
 - [ ] \(Option to) view output markdown in browser rather than saving
 - [ ] Publish to the Chrome web store. **NB** guidelines [state](https://developers.google.com/apps-script/add-ons/publish):
      <pre>The add-on must be fully functional—it can't be a “work in progress.”</pre>
