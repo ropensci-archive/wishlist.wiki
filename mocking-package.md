@@ -19,4 +19,4 @@ The downside of this is that it doesn't offer any protection against the API str
 
 ##Volunteers and work
 
-- Scott Wilson (@scottcwilson) 
+- Scott Wilson (@scottcwilson) - Guys, I'd be happy to work on this but I'd need someone to help get me started. 
