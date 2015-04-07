@@ -7,6 +7,7 @@ Despite this being ROpenSci-hosted, these are not limited to scientific packages
 2. A [mocking package](https://github.com/ropensci/wishlist/wiki/mocking-package).
 3. A [STBase interface](https://github.com/ropensci/wishlist/wiki/STBase-(phylogenetic-tree-database)).
 4. A [Google Docs-Rmarkdown GUI](https://github.com/ropensci/wishlist/wiki/Google-Docs-as-Rmarkdown-writing-GUI).
+5. An [Open Data Kit Collect form generator package](https://github.com/ropensci/wishlist/wiki/Open-Data-Kit-Collect-form-generator-package).
 
 ##Ideas for rebuilt packages
 1. [An RDF reading/writing package](https://github.com/ropensci/wishlist/wiki/RDF-reading-writing)
